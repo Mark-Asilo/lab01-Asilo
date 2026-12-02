@@ -1,0 +1,1 @@
+print("My Name is Mark Daniel O. Asilo, my section is IT32S3, and my goal for this course is to learn more")
